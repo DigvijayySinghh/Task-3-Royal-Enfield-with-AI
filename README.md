@@ -1,8 +1,40 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
+## ChatBot Setup
+
+This project uses a third-party chatbot from [Groq.ai](https://groq.com/).
+
+### Steps you need to take to setup the Chatbot:
+
+#### &#8226; Go to the Groq Console: https://console.groq.com/
+
+1. Sign up for an account.
+2. In the dashboard, navigate to the "API Keys" section.
+3. Click "+ Create API Key", give it a name, and create it.
+4. Important: Copy the key immediately and save it somewhere safe.
+
+#### &#8226; Secure the API Key
+
+1. Create an .env.local file.
+2. Add your new Groq API key like this:
+
+```
+GROQ_API_KEY="your_groq_api_key_here"
+```
+
+#### &#8226; Now let's get started.
+
 ## Getting Started
 
-First, run the development server:
+### Steps you need to take before running this project:
+
+#### 1. Install dependencies:
+
+```
+npm install
+```
+
+#### Run the development server:
 
 ```bash
 npm run dev
